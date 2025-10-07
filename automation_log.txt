@@ -1,0 +1,87 @@
+This is a log message
+[2025-10-07 09:28:36] 🚀 Interactive Full Automation Started
+[2025-10-07 09:28:48] ➡️ Starting: Fetching: artificial intelegence
+[2025-10-07 09:28:50] ✅ Completed: Fetching: artificial intelegence
+[2025-10-07 09:28:50] ➡️ Starting: Generating consolidated report
+[2025-10-07 09:29:11] ✅ Completed: Generating consolidated report
+[2025-10-07 09:29:11] ➡️ Starting: Converting report to PDF
+[2025-10-07 09:29:15] ✅ Completed: Converting report to PDF
+[2025-10-07 09:29:15] ➡️ Starting: Generating AI summary
+[2025-10-07 09:29:24] ✅ Completed: Generating AI summary
+[2025-10-07 09:29:24] ✅ All steps completed!
+[2025-10-07 10:01:21.542692] 🚀 Day 14: ML Integration Pipeline Started
+[2025-10-07 10:01:21.546551] ✅ Loaded structured data with 25 rows
+[2025-10-07 10:01:21.548224] ✅ Cleaned abstracts
+[2025-10-07 10:01:21.568694] ✅ TF-IDF vectorization completed
+[2025-10-07 10:01:21.571110] ✅ ML model trained
+[2025-10-07 10:01:21.574824] 🎯 Accuracy: 0.80
+[2025-10-07 10:01:21.574879] 📊 Classification Report:
+                             precision    recall  f1-score   support
+
+    Artificial_Intelligence       1.00      1.00      1.00         2
+           Machine_Learning       0.67      1.00      0.80         2
+Natural_Language_Processing       0.00      0.00      0.00         1
+
+                   accuracy                           0.80         5
+                  macro avg       0.56      0.67      0.60         5
+               weighted avg       0.67      0.80      0.72         5
+
+[2025-10-07 10:01:21.581416] 💾 Model and vectorizer saved
+[2025-10-07 10:01:21.583587] ✅ Predictions saved to predicted_data.csv
+[2025-10-07 10:01:21.583637] 🚀 Day 14 pipeline completed successfully
+[2025-10-07 10:02:31] 🚀 Interactive Full Automation Started
+[2025-10-07 10:02:34] ➡️ Starting: Fetching: ai
+[2025-10-07 10:02:38] ✅ Completed: Fetching: ai
+[2025-10-07 10:02:38] ➡️ Starting: Generating consolidated report
+[2025-10-07 10:03:02] ✅ Completed: Generating consolidated report
+[2025-10-07 10:03:02] ➡️ Starting: Converting report to PDF
+[2025-10-07 10:03:07] ✅ Completed: Converting report to PDF
+[2025-10-07 10:03:07] ➡️ Starting: Generating AI summary
+[2025-10-07 10:03:13] ✅ Completed: Generating AI summary
+[2025-10-07 10:03:13] ✅ All steps completed!
+[2025-10-07 10:05:26] 🚀 Starting automation pipeline
+[2025-10-07 10:09:16] 🚀 Starting automatic research data gathering...
+[2025-10-07 10:09:16] ❌ Failed to fetch summary for Artificial Intelligence. Status code: 403
+[2025-10-07 10:09:16] ❌ Failed to fetch summary for Machine Learning. Status code: 403
+[2025-10-07 10:09:17] ❌ Failed to fetch summary for Natural Language Processing. Status code: 403
+[2025-10-07 10:09:17] ❌ Failed to fetch summary for Computer Vision. Status code: 403
+[2025-10-07 10:09:17] ❌ Failed to fetch summary for Data Science. Status code: 403
+[2025-10-07 10:09:17] ✅ All topics processed! Check the folder 'research_data/' and 'automation_log.txt'.
+[2025-10-07 10:11:43] 🚀 Starting automatic research data gathering
+[2025-10-07 10:11:48] ➡️ Fetching: Artificial Intelligence
+[2025-10-07 10:11:49] ✅ Saved: Artificial Intelligence
+[2025-10-07 10:11:49] ➡️ Fetching: Machine Learning
+[2025-10-07 10:11:49] ✅ Saved: Machine Learning
+[2025-10-07 10:11:49] ➡️ Fetching: Natural Language Processing
+[2025-10-07 10:11:49] ✅ Saved: Natural Language Processing
+[2025-10-07 10:11:49] ✅ All topics processed! Check the folder 'research_data/' and 'automation_log.txt'.
+[2025-10-07 10:24:22] 🚀 Starting full automation pipeline
+[2025-10-07 10:25:23] ➡️ Fetching: Artificial Intelligence
+[2025-10-07 10:25:23] ❌ Attempt 1: Failed to fetch Artificial Intelligence (status 202)
+[2025-10-07 10:25:25] ❌ Attempt 2: Failed to fetch Artificial Intelligence (status 202)
+[2025-10-07 10:25:28] ❌ Attempt 3: Failed to fetch Artificial Intelligence (status 202)
+[2025-10-07 10:25:30] ➡️ Fetching: Machine Learning
+[2025-10-07 10:25:30] ❌ Attempt 1: Failed to fetch Machine Learning (status 202)
+[2025-10-07 10:25:32] ❌ Attempt 2: Failed to fetch Machine Learning (status 202)
+[2025-10-07 10:25:34] ❌ Attempt 3: Failed to fetch Machine Learning (status 202)
+[2025-10-07 10:25:36] ➡️ Fetching: Natural Language Processing
+[2025-10-07 10:25:36] ❌ Attempt 1: Failed to fetch Natural Language Processing (status 202)
+[2025-10-07 10:25:39] ❌ Attempt 2: Failed to fetch Natural Language Processing (status 202)
+[2025-10-07 10:25:41] ❌ Attempt 3: Failed to fetch Natural Language Processing (status 202)
+[2025-10-07 10:25:43] ➡️ Fetching: Computer Vision
+[2025-10-07 10:25:44] ❌ Attempt 1: Failed to fetch Computer Vision (status 202)
+[2025-10-07 10:25:46] ❌ Attempt 2: Failed to fetch Computer Vision (status 202)
+[2025-10-07 10:25:48] ❌ Attempt 3: Failed to fetch Computer Vision (status 202)
+[2025-10-07 10:25:50] ➡️ Fetching: Data Science
+[2025-10-07 10:25:50] ❌ Attempt 1: Failed to fetch Data Science (status 202)
+[2025-10-07 10:25:52] ❌ Attempt 2: Failed to fetch Data Science (status 202)
+[2025-10-07 10:25:55] ❌ Attempt 3: Failed to fetch Data Science (status 202)
+[2025-10-07 10:25:57] ➡️ Consolidating report
+[2025-10-07 10:25:57] ✅ Consolidated report saved as Research_Report.txt
+[2025-10-07 10:25:57] ➡️ Converting report to PDF
+[2025-10-07 18:34:38] 🚀 Starting Research Analyzer (Day 16)
+[2025-10-07 18:34:38] 📂 Loading research data for analysis...
+[2025-10-07 18:34:38] 🧠 Computing TF-IDF features...
+[2025-10-07 18:34:38] 📊 Scoring topics based on research relevance...
+[2025-10-07 18:34:38] ✅ Topic analysis saved as topic_analysis.csv
+[2025-10-07 18:34:38] 🎯 Research Analyzer completed successfully!
